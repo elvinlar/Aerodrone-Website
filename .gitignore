@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Local original video exceeds GitHub's standard 100 MB single-file limit.
+assets/videos/field-footage/field-footage-01.mov

@@ -1,0 +1,65 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6f2">
+  <meta name="description" content="Explore Aerodrone Agricultural Spraying Corp.'s aerial spraying, aerial hauling, and aerial mapping services.">
+  <title>Our Services — Aerodrone Agricultural Spraying Corp.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="services-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Aerodrone home"><img src="assets/images/brand/aerodrone-logo-transparent.png" alt="Aerodrone"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="index.html#about">About us</a><a href="drones.html">Our drones</a><a href="services.html" aria-current="page">Services</a>
+      <a class="nav-cta" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="services-hero">
+      <div class="services-hero-image" role="img" aria-label="Agricultural drone spraying crops across a field"></div>
+      <div class="services-hero-shade"></div>
+      <div class="services-hero-content"><p class="eyebrow"><span class="eyebrow-line"></span> AERODRONE AGRICULTURAL SPRAYING CORP.</p><h1>Agriculture in motion.<br><em>Solutions from above.</em></h1><p>Three aerial services to support agricultural farms, plantations, and landowners.</p><a class="button button-light" href="#service-list">Explore our services <span>↓</span></a></div>
+      <span class="services-hero-index">OUR SERVICES <span>—</span> 01 / 03</span>
+    </section>
+    <section class="detailed-services" id="service-list">
+      <article class="detail-service" id="spraying">
+        <div class="detail-image"><img src="assets/images/site/spray.jpg" alt="Agricultural drone spraying crops over a field" loading="lazy"><span class="detail-image-label">01 / FIELD APPLICATION</span></div>
+        <div class="detail-copy"><div class="section-index">01 <span>—</span> AERIAL SPRAYING</div><h2>Aerial Spraying<br><em>Services</em></h2><p class="service-tech-note">Using advanced DJI Agras agricultural drones.</p><p class="detail-description">We provide efficient and precise aerial spraying solutions for agricultural farms and plantations. Using advanced drone technology, we help improve spraying operations, reduce manual labor, and support more efficient farm management.</p><h3>Key benefits</h3><ul class="benefit-list"><li>Precision pesticide and fertilizer application.</li><li>Efficient coverage of agricultural areas.</li><li>Reduced manual spraying labor.</li><li>Modern drone-assisted spraying operations.</li><li>Solutions for different agricultural environments.</li></ul><a class="button button-dark" href="contact.html">Inquire Now <span>↗</span></a></div>
+      </article>
+      <article class="detail-service detail-service-reverse" id="hauling">
+        <div class="detail-image"><img src="assets/images/site/hauling-prep.jpg" alt="Agricultural drone carrying a supply load above a farm" loading="lazy"><span class="detail-image-label">02 / AERIAL HAULING</span></div>
+        <div class="detail-copy"><div class="section-index">02 <span>—</span> AERIAL HAULING</div><h2>Aerial Hauling<br><em>Services</em></h2><p class="detail-description">We offer drone-assisted aerial hauling solutions designed to support agricultural operations, particularly in areas where conventional transportation can be difficult or limited. Our services help transport agricultural supplies and materials efficiently.</p><h3>Key benefits</h3><ul class="benefit-list"><li>Transportation of agricultural supplies and materials.</li><li>Support for farms with difficult terrain.</li><li>Drone-assisted delivery operations.</li><li>Efficient movement of materials in suitable operating environments.</li></ul><a class="button button-dark" href="contact.html">Inquire Now <span>↗</span></a></div>
+      </article>
+      <article class="detail-service" id="mapping">
+        <div class="detail-image"><img src="https://images.pexels.com/photos/40950120/pexels-photo-40950120.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Aerial view of green crop rows for farm mapping" loading="lazy"><span class="detail-image-label">03 / LAND VISUALIZATION</span></div>
+        <div class="detail-copy"><div class="section-index">03 <span>—</span> AERIAL MAPPING</div><h2>Aerial Mapping<br><em>Services</em></h2><p class="detail-description">We provide aerial mapping services that help agricultural businesses and landowners obtain valuable aerial information about their properties and agricultural areas. Our drone-based mapping solutions support better land assessment, planning, and farm management.</p><h3>Key benefits</h3><ul class="benefit-list"><li>Aerial land mapping.</li><li>High-resolution aerial imagery.</li><li>Agricultural area assessment.</li><li>Farm layout and land visualization.</li><li>Mapping data to support agricultural planning.</li></ul><a class="button button-dark" href="contact.html">Inquire Now <span>↗</span></a></div>
+      </article>
+    </section>
+    <section class="services-contact"><p class="eyebrow"><span class="eyebrow-line"></span> HAVE A PROJECT IN MIND?</p><h2>Let’s talk about<br><em>your field.</em></h2><a class="button button-light" href="contact.html">Get in touch <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html" aria-label="Aerodrone home"><img src="assets/images/brand/aerodrone-logo-transparent.png" alt="Aerodrone"></a><span>© 2026 AERODRONE AGRICULTURAL SPRAYING CORP.</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.main-nav');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      nav.classList.toggle('is-open', !open);
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      toggle.setAttribute('aria-expanded', 'false');
+      nav.classList.remove('is-open');
+    }));
+  </script>
+  <script src="site-interactions.js" defer></script>
+</body>
+</html>
+
+
+

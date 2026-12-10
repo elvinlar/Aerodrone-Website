@@ -1,0 +1,57 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6f2">
+  <meta name="description" content="Contact Aerodrone Agricultural Spraying Corp. about aerial spraying, hauling, and mapping services.">
+  <title>Contact Us — Aerodrone Agricultural Spraying Corp.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="contact-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Aerodrone home"><img src="assets/images/brand/aerodrone-logo-transparent.png" alt="Aerodrone"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="index.html#about">About us</a><a href="drones.html">Our drones</a><a href="services.html">Services</a>
+      <a class="nav-cta" href="contact.html" aria-current="page">Contact us <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="contact-hero"><div class="section-index">AERODRONE AGRICULTURAL SPRAYING CORP.</div><h1>Let’s talk about<br><em>your operation.</em></h1><p>Send an inquiry about aerial spraying, aerial hauling, or aerial mapping.</p></section>
+    <section class="contact-content">
+      <div class="contact-details">
+        <div class="section-index">CONTACT DETAILS</div>
+        <h2>We’re ready<br>to <em>connect.</em></h2>
+        <a class="contact-detail-card" href="tel:+639776771867"><span class="contact-detail-icon" aria-hidden="true">↗</span><span><small>CALL US</small><b>0977 677 1867</b></span></a>
+        <a class="contact-detail-card" href="mailto:aerodrone.agrispraying@gmail.com"><span class="contact-detail-icon" aria-hidden="true">@</span><span><small>EMAIL US</small><b>aerodrone.agrispraying@gmail.com</b></span></a>
+        <div class="contact-detail-card contact-address"><span class="contact-detail-icon" aria-hidden="true">⌖</span><span><small>LOCATION</small><b>Davao City, Philippines 8000</b></span></div>
+      </div>
+      <div class="contact-inquiry-panel">
+        <div class="section-index">SEND AN INQUIRY</div>
+        <h2>Let’s start<br><em>a conversation.</em></h2>
+        <p>Use Gmail to send Aerodrone your inquiry about services or drones for sale.</p>
+        <a class="button button-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aerodrone.agrispraying%40gmail.com&amp;su=Website%20Inquiry" target="_blank" rel="noopener">Send an inquiry <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html" aria-label="Aerodrone home"><img src="assets/images/brand/aerodrone-logo-transparent.png" alt="Aerodrone"></a><span>© 2026 AERODRONE AGRICULTURAL SPRAYING CORP.</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.main-nav');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      nav.classList.toggle('is-open', !open);
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      toggle.setAttribute('aria-expanded', 'false');
+      nav.classList.remove('is-open');
+    }));
+  </script>
+  <script src="site-interactions.js" defer></script>
+</body>
+</html>
