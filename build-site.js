@@ -8,6 +8,8 @@ const siteFiles = [
   'drones.html',
   'services.html',
   'contact.html',
+  'robots.txt',
+  'sitemap.xml',
   'styles.css',
   'image-viewer.js',
   'site-interactions.js',

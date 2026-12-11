@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aerodrone-website.pages.dev/sitemap.xml
